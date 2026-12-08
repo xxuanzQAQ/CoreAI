@@ -1,0 +1,14 @@
+[project]
+name = "gsuid-plugin-coreai"
+version = "1.0.0"
+description = "CoreAI 扩展插件：会话级 AI 唤醒词与 @/引用触发开关、聊天内导入与切换自定义人格"
+requires-python = ">=3.11,<4.0"
+dependencies = []
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"

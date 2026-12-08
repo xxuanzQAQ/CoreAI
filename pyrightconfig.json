@@ -1,0 +1,8 @@
+{
+  "typeCheckingMode": "basic",
+  "include": ["CoreAI", "tests"],
+  "extraPaths": ["../../..", "../../../gsuid_core"],
+  "pythonVersion": "3.11",
+  "venvPath": "../../..",
+  "venv": ".venv"
+}
